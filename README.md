@@ -40,7 +40,7 @@ A full-stack NFT marketplace where users can mint, buy, and sell NFTs securely o
 ## 📬 Connect with Me  
 🔗 **GitHub:** [github.com/rantu-thakuria](https://github.com/Quadra-v69)  
 💼 **LinkedIn:** [linkedin.com/in/rantu-thakuria](https://linkedin.com/in/quadra_v69)  
-🌐 **Portfolio Website:** [rantuthakuria.dev](https://rantuthakuria.dev)  
+🌐 **Portfolio Website:** [rantuthakuria.dev](https://rantu.vercel.app/)  
 
 ---
 
